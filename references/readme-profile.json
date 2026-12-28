@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 109｜Soft Geometric Deconstruction: rebuilds the subject, outline and structure of a photo as a blocky, modular geometric illustration — a few large, complete rectangles, squares, rounded squares, ovals and triangles rather than many small fragments, people with square faces, clear jaws and block features, buildings as solid masses with façade zones and window rhythm, flat colour pieces joined like paper collage, a small subject in large whitespace placed off-centre or against an edge, gentle paper grain and light print texture, two to four colours from the photo refined into soft tones (cream, apricot, peach, mist blue, sage, warm brown), and a few small labels in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-109 or asks for blocky geometric, modular collage or soft modernist geometric illustration from a photo.",
-  "short_description": "柔和几何解构志：把照片拆成少量完整的大方块，用柔和配色拼成纸本几何插画",
+  "short_description": "柔彩大方块·几何拼贴构成·硬壳笔记本：把照片拆成少量完整的大方块，用柔和配色拼成纸本几何插画",
   "zh-CN": {
-    "name": "柔和几何解构志",
+    "name": "柔彩大方块·几何拼贴构成·硬壳笔记本",
+    "old_name": "柔和几何解构志",
+    "open": "蓬松的云和糊掉的人影，到这儿都切成了大色块。细腻光影收进彩纸片里，一片叠一片。",
+    "points": [
+      {
+        "title": "隔着空白还是对上了",
+        "text": "男孩看飞机那张，小飞机朝右上方爬升，男孩仰头望着它。糊掉的侧脸切出了方下巴。原本一虚一实的两头都成了清楚的色块，隔着空白也对上了。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "一片直边里留了处弯",
+        "text": "南瓜和兰花那张，编织篮、木雕和花叶都成了直边。偏偏画框里的燕子没变方，还甩着弯翅膀。周围大多是直边，多出这几道弯弧，画面就不死板了。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "圆的东西切成方块，怎么还认得出？留一处关键的转折不动：人脸留下巴，飞机留机翼，猫留两只尖耳朵。别处尽管切直，眼睛抓住这一处，就知道画的是什么。",
+    "trick_prompt": "扁平几何拼贴，用少量大矩形、圆角方块概括主体，避免切碎；提原图2–4种柔和主色平涂，大面积留白，带纸纹。",
+    "when": "色块分明、好概括的照片：晚霞云朵、窗边花束、器物桌角。",
     "tagline": "把照片拆成几块完整的大方块，再用柔和的颜色拼回一个好认的形象。",
     "look": "主体用更少、更大、更完整的矩形、方块、圆角方块、椭圆和三角形重新拼出来，不切成零碎小块。人物会有方形脸、清楚的下颌线和块面五官，建筑变成方整体量、立面分区和窗洞节奏，动物、植物、器物也都有方块秩序。色块像纸片一样拼接，主体尺度小，偏心、贴边或局部裁切，四周大片留白。表面有温和的纸张颗粒和一点版画印刷感。颜色是从照片取的二到四种，调成奶油白、杏色、蜜桃粉、雾蓝、鼠尾草绿、暖棕这类柔和色。文字只有小小的标题、注释或编号。",
     "traits": [
