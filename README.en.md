@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 109｜Soft Geometric Deconstruction
+# XXD Panel 109｜Soft Blocks · Geometric Collage · Hardcover Notebook
 
 **Breaks a photo into a few large, whole blocks, then reassembles a recognisable figure in soft colours.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Here, fluffy clouds and a blurred figure become broad blocks of colour. Delicate light and shadow are tucked into paper-like shapes, one layered over another.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Connected across the gap"><br><strong>Connected across the gap</strong><br>In the image of the person watching the plane, a small plane climbs towards the upper right as the person looks up. The blurred profile is simplified into a square jaw. Both subjects, once one soft and one sharp, become clear blocks of colour; they still meet across the empty space.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="One curve among straight edges"><br><strong>One curve among straight edges</strong><br>In the image with pumpkins and orchids, the woven basket, wooden carving, and the orchid's flowers and leaves all become straight-edged shapes. But the swallows in the framed picture keep their curves, their curved wings still intact. Those few arcs among all the straight edges keep the picture from feeling stiff.</td>
+  </tr>
+</table>
+
+**Steal this trick:** How can a round thing, cut into blocks, still be recognisable? Keep one key turn intact: the jaw on a face, the wing on a plane, the two pointed ears on a cat. Make the rest straight if you like. The eye catches that one detail and knows what it is.
+
+Copy this line:
+
+> Flat geometric collage. Summarise the subject with a few large rectangles and rounded blocks; avoid breaking it into tiny pieces. Extract 2–4 soft main colours from the original image and use flat fills. Leave generous negative space and add paper grain.
+
+**When to use it:** Photos with clear colour blocks and easy-to-summarise shapes: sunset clouds, flowers by a window, or objects at the corner of a table.
+
+**Formerly:** Soft Geometric Deconstruction<br>**Keywords:** Large modular blocks · Geometric splitting · Soft palette · Paper grain · Modernist collage · Editorial whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 109 prompt.
 
-- **What it looks like:** The subject is rebuilt from fewer, larger, complete rectangles, squares, rounded squares, ovals and triangles rather than many small fragments. People get square faces, clear jawlines and block features; buildings become solid masses with façade zones and window rhythm; animals, plants and objects follow the same blocky order. Colour pieces are joined like paper, and the subject is kept small, off-centre, against an edge or partly cropped, inside wide whitespace. The surface has gentle paper grain and a light print feel. Two to four colours from the photo are refined into soft tones such as cream, apricot, peach, mist blue, sage and warm brown. Text is limited to a small title, note or number.
-- **Keywords:** Large modular blocks · Geometric splitting · Soft palette · Paper grain · Modernist collage · Editorial whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

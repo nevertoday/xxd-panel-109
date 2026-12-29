@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-109"
   short_description: "柔彩大方块·几何拼贴构成·硬壳笔记本：把照片拆成少量完整的大方块，用柔和配色拼成纸本几何插画"
-  default_prompt: "Use $xxd-panel-109 to turn my photo into Soft Geometric Deconstruction artwork."
+  default_prompt: "Use $xxd-panel-109 to turn my photo into Soft Blocks artwork."
 
 policy:
   allow_implicit_invocation: true
